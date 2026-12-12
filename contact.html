@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BioShield Cyber & Forensics | Contact</title>
+  <meta name="description" content="Contact BioShield Cyber & Forensics for cybersecurity and forensic science information.">
+  <!-- Part B: paste your Google Fonts link tags below this line. -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">
+      <img src="images/logo.png"
+           alt="BioShield Cyber and Forensics logo"
+           width="200">
+    </a>
+    <nav aria-label="Main menu">
+      <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+  <section class="page-intro">
+    <h1>Contact Us</h1>
+
+    <p>
+      Have questions about cybersecurity, digital safety,
+      or forensic science? Send us a message and we will
+      respond as soon as possible.
+    </p>
+  </section>
+
+  <!-- Part E: build your form below this line. -->
+  <p class="form-message"
+     id="form-message"
+     role="status"></p>
+
+  <form class="contact-form" action="#" method="get">
+
+    <div class="field">
+      <label for="name">Name (required)</label>
+
+      <input type="text"
+            id="name"
+            name="name"
+            required>
+    </div>
+
+    <div class="field">
+      <label for="email">Email (required)</label>
+
+      <input type="email"
+            id="email"
+            name="email"
+            required>
+    </div>
+
+    <div class="field">
+      <label for="topic">Topic</label>
+
+      <select id="topic" name="topic">
+        <option value="cybersecurity">Cybersecurity</option>
+        <option value="digital-safety">Digital Safety</option>
+        <option value="forensics">Forensic Science</option>
+        <option value="general">General Questions</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label for="message">Message (required)</label>
+
+      <textarea id="message"
+                name="message"
+                rows="5"
+               required></textarea>
+    </div>
+
+    <button class="button" type="submit">
+      Send Message
+    </button>
+
+     </form>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 BioShield Cyber & Forensics. Created by Beatriz Martinez.</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

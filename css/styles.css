@@ -1,0 +1,234 @@
+/* =======================================================
+   BioShield Cyber & Forensics: styles.css
+   Created by: Beatriz Martinez
+   Mobile first: these styles are for phones. Wider screens
+   get their changes in the media queries at the end.
+   ======================================================= */
+
+/* ----- 1. Base (done for you) ----- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: #222222;
+  background-color: #ffffff;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* ----- 2. Fonts and colors ----- */
+body {
+  font-family: Inter, Arial, sans-serif;
+  color: #0F172A;
+  background-color: #E2E8F0;
+}
+
+h1,
+h2,
+h3 {
+  font-family: Merriweather, Georgia, serif;
+}
+
+.button {
+  display: inline-block;
+  padding: 14px 28px;
+  border-radius: 8px;
+  background-color: #1E3A8A;
+  color: #FFFFFF;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* ----- 3. Header and menu ----- */
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px 24px;
+  padding: 16px 20px;
+  background-color: #FFFFFF;
+}
+
+.logo {
+  color: #1E3A8A;
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu a {
+  color: #0F172A;
+  text-decoration: none;
+}
+
+/* ----- 4. Home page ----- */
+.hero {
+  padding: 32px 20px;
+}
+
+.features {
+  padding: 32px 20px;
+}
+
+.feature-list {
+  display: grid;
+  gap: 16px;
+}
+
+.feature {
+  background-color: #FFFFFF;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.hero-image {
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+
+
+/* ----- 5. Other pages ----- */
+main {
+  padding: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+caption {
+  padding-bottom: 10px;
+  font-weight: bold;
+}
+
+th,
+td {
+  padding: 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #1E3A8A;
+  color: #FFFFFF;
+}
+
+tr:nth-child(even) {
+  background-color: #f5f7fa;
+}
+
+#tips-button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: #1E3A8A;
+  color: #FFFFFF;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#tips-button:hover {
+  background-color: #142b68;
+}
+
+/* ----- 6. Form ----- */
+.contact-form {
+  background-color: #FFFFFF;
+  padding: 24px;
+  border-radius: 12px;
+  max-width: 700px;
+}
+
+.field {
+  margin-bottom: 16px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #0F172A;
+  border-radius: 8px;
+  font: inherit;
+}
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+button:focus-visible {
+  outline: 3px solid #38BDF8;
+  outline-offset: 2px;
+}
+
+.form-message {
+  margin: 0 0 20px;
+  padding: 14px 18px;
+  border-left: 4px solid #1E3A8A;
+  border-radius: 8px;
+  background-color: #bfdbfe;
+  color: #0F172A;
+}
+
+.form-message:empty {
+  display: none;
+}
+
+/* ----- 7. Footer ----- */
+.site-footer {
+  padding: 20px;
+  text-align: center;
+  background-color: #0F172A;
+  color: #FFFFFF;
+}
+
+/* ----- 8. Tablets and larger ----- */
+@media (min-width: 600px) {
+
+  .feature-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+}
+
+/* ----- 9. Desktops ----- */
+@media (min-width: 900px) {
+
+  .hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+  }
+
+  .hero-image {
+    max-width: 500px;
+  }
+
+}
